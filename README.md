@@ -1,8 +1,5 @@
 <h1 align="center">Hi , I'm Vanshika :) </h1>
 
-<h3 align="center">
-Machine Learning • Deep Learning • Computer Vision
-</h3>
 
 <p align="center">
 Building AI models that solve real-world problems through research and practical implementation.
