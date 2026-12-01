@@ -23,13 +23,7 @@ Building AI models that solve real-world problems through research and practical
 - Medical Image Analysis
 - AI Research
 
-🌱 Currently learning
 
-- Transformer Architectures
-- MLOps
-- Research Paper Implementation
-
----
 
 ## 🚀 Featured Project
 
